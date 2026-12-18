@@ -230,7 +230,7 @@
   .contact-panel{text-align:center;padding:clamp(40px,6vw,70px) clamp(22px,5vw,60px)}
   .contact-panel h2{font-size:clamp(1.9rem,5vw,3.1rem)}
   .contact-panel p{color:var(--muted);max-width:560px;margin:18px auto 34px;font-size:1.12rem}
-  .contact-cards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .contact-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:780px;margin:0 auto}
   .contact-card{display:flex;flex-direction:column;gap:4px;align-items:center;text-decoration:none;color:var(--text);
     border:1px solid var(--line);border-radius:14px;padding:20px 30px;background:rgba(34,211,238,.05);transition:.25s;min-width:230px}
   .contact-card:hover{border-color:rgba(103,232,249,.6);box-shadow:var(--glow);transform:translateY(-3px)}
@@ -255,6 +255,7 @@
   @media (max-width:520px){
     body{font-size:17px}
     .hero-meta{gap:20px}
+    .contact-cards{grid-template-columns:1fr}
     .contact-card{min-width:100%}
     .timeline{padding-left:30px}
     .job::before{left:-30px}
@@ -606,6 +607,9 @@
       <div class="contact-cards">
         <a class="contact-card" href="mailto:anttumajumder10@gmail.com">
           <span>Email</span><b>anttumajumder10@gmail.com</b>
+        </a>
+        <a class="contact-card" href="tel:+8801568861987">
+          <span>Phone</span><b>01568861987</b>
         </a>
         <div class="contact-card">
           <span>Base</span><b>Dhaka / Barishal, Bangladesh</b>
